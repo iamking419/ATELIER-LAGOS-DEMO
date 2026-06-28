@@ -1,0 +1,45 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="256" height="256" fill="#0A0A0A"/>
+  
+  <!-- Outer elegant square frame -->
+  <rect x="30" y="30" width="196" height="196" fill="none" stroke="#C9A96E" stroke-width="2.5" stroke-linecap="round"/>
+  
+  <!-- Inner decorative corners (top-left) -->
+  <line x1="30" y1="45" x2="50" y2="45" stroke="#C9A96E" stroke-width="2" stroke-linecap="round"/>
+  <line x1="45" y1="30" x2="45" y2="50" stroke="#C9A96E" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Inner decorative corners (top-right) -->
+  <line x1="206" y1="45" x2="226" y2="45" stroke="#C9A96E" stroke-width="2" stroke-linecap="round"/>
+  <line x1="211" y1="30" x2="211" y2="50" stroke="#C9A96E" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Inner decorative corners (bottom-left) -->
+  <line x1="30" y1="211" x2="50" y2="211" stroke="#C9A96E" stroke-width="2" stroke-linecap="round"/>
+  <line x1="45" y1="206" x2="45" y2="226" stroke="#C9A96E" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Inner decorative corners (bottom-right) -->
+  <line x1="206" y1="211" x2="226" y2="211" stroke="#C9A96E" stroke-width="2" stroke-linecap="round"/>
+  <line x1="211" y1="206" x2="211" y2="226" stroke="#C9A96E" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Center divider line (subtle) -->
+  <line x1="128" y1="70" x2="128" y2="186" stroke="#C9A96E" stroke-width="1.2" opacity="0.3"/>
+  
+  <!-- Main text: "AL" in luxury serif -->
+  <g>
+    <!-- "A" - Left side -->
+    <text x="68" y="165" font-family="Cormorant Garamond, serif" font-size="92" font-weight="300" fill="#C9A96E" letter-spacing="-2" text-anchor="middle">A</text>
+    
+    <!-- "L" - Right side -->
+    <text x="188" y="165" font-family="Cormorant Garamond, serif" font-size="92" font-weight="300" fill="#C9A96E" letter-spacing="-2" text-anchor="middle">L</text>
+  </g>
+  
+  <!-- Gold accent dots (subtle sophistication) -->
+  <circle cx="55" cy="100" r="2.5" fill="#C9A96E" opacity="0.6"/>
+  <circle cx="201" cy="156" r="2.5" fill="#C9A96E" opacity="0.6"/>
+  
+  <!-- Top center accent line -->
+  <line x1="110" y1="38" x2="146" y2="38" stroke="#C9A96E" stroke-width="1.5" opacity="0.7"/>
+  
+  <!-- Bottom center accent line -->
+  <line x1="110" y1="218" x2="146" y2="218" stroke="#C9A96E" stroke-width="1.5" opacity="0.7"/>
+</svg>
